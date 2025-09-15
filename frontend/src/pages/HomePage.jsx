@@ -59,14 +59,17 @@ const HomePage = () => {
 
   return (
     <div className="home-page">
-      {/* Cover Image */}
-      <section className="cover-section">
-        <img 
-          src="/images/CHICKN'N NEEDS COVER HOMEPAGE.png" 
-          alt="Chick'N Needs Cover" 
-          className="cover-image"
-        />
-      </section>
+<section className="cover-section">
+  <img 
+    src="/images/COVERS.png" 
+    alt="Chick'N Needs Cover" 
+    className="cover-image"
+  />
+  <Link to="/products" className="browse-products-btn">
+    Browse Products
+  </Link>
+</section>
+
 
       {/* Features Section */}
       <section className="features-section">
